@@ -1,5 +1,7 @@
 # opensource
 
+> **Consolidated (2026-12-17):** Our curated open-source catalog, credited insights, and AI-agent practices have moved to **[resourcehub.net](https://resourcehub.net/)**, **[gems.wiki](https://gems.wiki/)**, and **[rivendale/overbuilt](https://github.com/rivendale/overbuilt)**. This repository is preserved read-only so existing pinned reusable workflow references keep working.
+
 > Part of a set of public repos maintained separately. Start at
 > [hsi-operator](https://github.com/rivendale/hsi-operator): it says what each one is for and
 > when to read it.
