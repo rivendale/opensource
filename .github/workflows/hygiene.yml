@@ -43,7 +43,7 @@ jobs:
           echo "::error::call this workflow with hygiene_ref set to the commit SHA in your uses: line"
           exit 1
       - name: Check out the repository under test, with history for the mode check
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -61,7 +61,7 @@ jobs:
           fi
       - name: Check out the hygiene tool at hygiene_ref
         if: inputs.hygiene_ref != ''
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: rivendale/opensource
           ref: ${{ inputs.hygiene_ref }}
@@ -112,7 +112,7 @@ jobs:
           echo "::error::call this workflow with hygiene_ref set to the commit SHA in your uses: line"
           exit 1
       - name: Check out the repository under test
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Check that hygiene_ref is a commit SHA
@@ -124,7 +124,7 @@ jobs:
             || { echo "::error::hygiene_ref must be a full 40-character commit SHA"; exit 1; }
       - name: Check out the hygiene tool at hygiene_ref
         if: inputs.hygiene_ref != ''
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: rivendale/opensource
           ref: ${{ inputs.hygiene_ref }}
